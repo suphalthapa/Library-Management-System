@@ -1,0 +1,90 @@
+[
+    {
+        "first_name": "Amrit",
+        "last_name": "Tiwarii",
+        "email": "amrit23@gmail.com",
+        "password": "scrypt:32768:8:1$zpWx1SMqqVHCttOb$95f02ba4cce99e137687f2c625f5f2013bff331a3267608401139c72018ecd00a43840d5e0d0fff91320b56a6503647bd70162ac36213bb44c3156189a7fd3f7",
+        "role": "librarian",
+        "active": true
+    },
+    {
+        "first_name": "ram",
+        "last_name": "shah",
+        "email": "ramshah23@gmail.com",
+        "password": "scrypt:32768:8:1$neaKZNHAVD8XDn3R$0d58e211514d2c1c9d3f42d7de7db269d40325c9453a95d12883523ba283f9216b4fe8c3e6156422fc13a728eb3816e60ecf7bc08ac9671470ca23de80043c0a",
+        "role": "student",
+        "active": true
+    },
+    {
+        "first_name": "ram",
+        "last_name": "bum",
+        "email": "rambum@gmail.com",
+        "password": "scrypt:32768:8:1$My9l3LUhTByGVhce$b62bde9ac8c9c232df87f4508dfa374528b57279cdef395eb758959ad50d0bb356cce0b7aa0393d58399e7735dbe2bc12816861b01a9acb3dd61db9844f4dc1a",
+        "role": "librarian",
+        "active": true
+    },
+    {
+        "first_name": "Auto",
+        "last_name": "Tester",
+        "email": "autotest@example.com",
+        "password": "scrypt:32768:8:1$m3srVZZDBdWzx9Tf$be05ada3a224889b9d998f301e182f3cb29be285e60c5463eb8822d009b653fd4a268871d5fd8fb12b592984facaf68487415c862d251c1916b9f39a30dd6ff8",
+        "role": "student",
+        "active": true
+    },
+    {
+        "first_name": "suphal",
+        "last_name": "thapa",
+        "email": "suphalthapa@gmail.com",
+        "password": "scrypt:32768:8:1$gEBAsRb6VsyITMtm$95033b9d7023d4afaf4e61d21bf3dc25072f72ba7934da2108e0b84502cf78a651a4708d55ee1aa4bade1e0d7f1db3bb328ebeb968faa5e8f5a0fb6d13760142",
+        "role": "student",
+        "active": true
+    },
+    {
+        "first_name": "Auto",
+        "last_name": "Test",
+        "email": "test@example.com",
+        "password": "scrypt:32768:8:1$sGGZVIJVUKzUy5Ku$acbbd3fc570fdaa445508132bfc123db09973f69d5a04a23e60d6d58d4a6dea168a8c8e81cc0d6e1dec1689374c05b3ed3fec8e3a9ffcf5ace6ace1e775beaae",
+        "role": "student",
+        "active": true
+    },
+    {
+        "first_name": "sita",
+        "last_name": "thapa",
+        "email": "sita@gmail.com",
+        "password": "scrypt:32768:8:1$uol7zGK0HdMeKTnP$15bdb868850403b1eea9dc8ac56cc3d00e546833cc14925e1623eb31ba3e042df1838a76ef4847e443c70905ab8dea05f9dc02480bd444941790a34e89937904",
+        "role": "librarian",
+        "active": true
+    },
+    {
+        "first_name": "sita",
+        "last_name": "bum",
+        "email": "sitabum@gmail.com",
+        "password": "scrypt:32768:8:1$Fb3XLtumcMl8PvIX$b9428a2003a3f983b535d815846e752aec1f7e355062b44930fbacd5806696361f906ef62692fe3194cc99fd9bc1b59c8e14e0430c9cba0dd8b29b7deacf90f4",
+        "role": "librarian",
+        "active": true
+    },
+    {
+        "first_name": "namuna",
+        "last_name": "tiwari",
+        "email": "namunatiwari@gmail.com",
+        "password": "scrypt:32768:8:1$lg6OyjXmnIXfXjsP$c62d5ac3a881d5eccee65afed8d90a769db77a1b34bc17f7d4090392d96d7373253f846a5f6fef88e8ffc8ea7ef2f0167152c2351df128e9fd93bc544a308a11",
+        "role": "librarian",
+        "active": true
+    },
+    {
+        "first_name": "namuna",
+        "last_name": "sapkota",
+        "email": "namuna@gmail.com",
+        "password": "scrypt:32768:8:1$nQOtg7GGnJMKrfGq$2aea100248a3ce7910399e1ab807fb6a23e6c24117025568dff345a8459a154504efa71b9dfb9f22a1effbecaba9f4f589ff3eed540465722c49bb0b24f15362",
+        "role": "student",
+        "active": true
+    },
+    {
+        "first_name": "deepa",
+        "last_name": "thapa",
+        "email": "deepa@gmail.com",
+        "password": "scrypt:32768:8:1$aM0vP4vavRVlvD9x$845e93f050ee5f0d92673aef2374125c36540b4672633c8de5d3068a97519a949de2e35ba76426af47b77c29e1cd3031e79527352da5bcd380c457e080b38f59",
+        "role": "librarian",
+        "active": true
+    }
+]

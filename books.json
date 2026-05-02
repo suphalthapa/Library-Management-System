@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Discrete Structure",
+        "author": "Sushant Paudel",
+        "category": "mathematics",
+        "quantity": 7,
+        "issued": 0
+    },
+    {
+        "id": 2,
+        "title": "C Programming",
+        "author": "Shirshir khanal",
+        "category": "Programming",
+        "quantity": 10,
+        "issued": 0
+    },
+    {
+        "id": 3,
+        "title": "Software Fundamentals",
+        "author": "Rupa Thapa",
+        "category": "Engineering",
+        "quantity": 5,
+        "issued": 0
+    }
+]
